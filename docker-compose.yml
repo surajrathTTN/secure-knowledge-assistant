@@ -1,0 +1,25 @@
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: secure-knowledge-assistant-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      HF_HOME: /models/huggingface
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - chroma_data:/app/data/chroma_db
+      - huggingface_models:/models/huggingface
+      - ./data:/app/data
+    restart: unless-stopped
+
+volumes:
+  chroma_data:
+  huggingface_models:

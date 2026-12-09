@@ -1,0 +1,263 @@
+{
+  "evaluation_name": "Secure Knowledge Assistant Retrieval Evaluation",
+  "current_strategy": {
+    "chunk_size": 450,
+    "overlap": 60,
+    "total_chunks": 280,
+    "total_questions": 20,
+    "hits_at_5": 20,
+    "hit_at_5_percent": 100.0,
+    "results": [
+      {
+        "question": "How many days of annual leave do employees get?",
+        "expected_document": "Leave Policy",
+        "expected_section": "Annual Leave",
+        "hit": true
+      },
+      {
+        "question": "What is the salary range for Band C?",
+        "expected_document": "Salary Bands",
+        "expected_section": "Band Structure",
+        "hit": true
+      },
+      {
+        "question": "How long does HR have to complete an investigation?",
+        "expected_document": "Disciplinary Process",
+        "expected_section": "Investigation",
+        "hit": true
+      },
+      {
+        "question": "What is the daily meal allowance for international travel?",
+        "expected_document": "Expense Policy",
+        "expected_section": "Meal Allowance",
+        "hit": true
+      },
+      {
+        "question": "How long must financial records be kept?",
+        "expected_document": "Audit Checklist",
+        "expected_section": "Record Retention",
+        "hit": true
+      },
+      {
+        "question": "Who must approve a 7500 USD purchase?",
+        "expected_document": "Budget and Purchase Approval Guideline",
+        "expected_section": "Approval Limits",
+        "hit": true
+      },
+      {
+        "question": "What are the office hours?",
+        "expected_document": "Office Hours",
+        "expected_section": "Office Hours",
+        "hit": true
+      },
+      {
+        "question": "How soon must a conflict of interest be declared?",
+        "expected_document": "Code of Conduct",
+        "expected_section": "Conflicts of Interest",
+        "hit": true
+      },
+      {
+        "question": "How long must passwords be?",
+        "expected_document": "IT Security Handbook",
+        "expected_section": "Passwords",
+        "hit": true
+      },
+      {
+        "question": "What is the annual learning budget?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Annual Learning Budget",
+        "hit": true
+      },
+      {
+        "question": "How many paid holidays does the company observe?",
+        "expected_document": "Office Hours",
+        "expected_section": "Company Holidays",
+        "hit": true
+      },
+      {
+        "question": "What is the retirement match?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Retirement",
+        "hit": true
+      },
+      {
+        "question": "How many counselling sessions does the EAP offer?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Employee Assistance",
+        "hit": true
+      },
+      {
+        "question": "How often are laptops replaced?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Equipment",
+        "hit": true
+      },
+      {
+        "question": "What is the on-call allowance?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "On-Call",
+        "hit": true
+      },
+      {
+        "question": "What is the referral bonus?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Referral",
+        "hit": true
+      },
+      {
+        "question": "What relocation lump sum applies to an international move?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Relocation",
+        "hit": true
+      },
+      {
+        "question": "How many paid volunteering days are there?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Volunteering",
+        "hit": true
+      },
+      {
+        "question": "How soon must a new manager complete Manager Essentials training?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Manager Essentials",
+        "hit": true
+      },
+      {
+        "question": "What is the notice period for a confirmed people manager?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Notice",
+        "hit": true
+      }
+    ]
+  },
+  "smaller_strategy": {
+    "chunk_size": 150,
+    "overlap": 30,
+    "total_chunks": 283,
+    "total_questions": 20,
+    "hits_at_5": 20,
+    "hit_at_5_percent": 100.0,
+    "results": [
+      {
+        "question": "How many days of annual leave do employees get?",
+        "expected_document": "Leave Policy",
+        "expected_section": "Annual Leave",
+        "hit": true
+      },
+      {
+        "question": "What is the salary range for Band C?",
+        "expected_document": "Salary Bands",
+        "expected_section": "Band Structure",
+        "hit": true
+      },
+      {
+        "question": "How long does HR have to complete an investigation?",
+        "expected_document": "Disciplinary Process",
+        "expected_section": "Investigation",
+        "hit": true
+      },
+      {
+        "question": "What is the daily meal allowance for international travel?",
+        "expected_document": "Expense Policy",
+        "expected_section": "Meal Allowance",
+        "hit": true
+      },
+      {
+        "question": "How long must financial records be kept?",
+        "expected_document": "Audit Checklist",
+        "expected_section": "Record Retention",
+        "hit": true
+      },
+      {
+        "question": "Who must approve a 7500 USD purchase?",
+        "expected_document": "Budget and Purchase Approval Guideline",
+        "expected_section": "Approval Limits",
+        "hit": true
+      },
+      {
+        "question": "What are the office hours?",
+        "expected_document": "Office Hours",
+        "expected_section": "Office Hours",
+        "hit": true
+      },
+      {
+        "question": "How soon must a conflict of interest be declared?",
+        "expected_document": "Code of Conduct",
+        "expected_section": "Conflicts of Interest",
+        "hit": true
+      },
+      {
+        "question": "How long must passwords be?",
+        "expected_document": "IT Security Handbook",
+        "expected_section": "Passwords",
+        "hit": true
+      },
+      {
+        "question": "What is the annual learning budget?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Annual Learning Budget",
+        "hit": true
+      },
+      {
+        "question": "How many paid holidays does the company observe?",
+        "expected_document": "Office Hours",
+        "expected_section": "Company Holidays",
+        "hit": true
+      },
+      {
+        "question": "What is the retirement match?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Retirement",
+        "hit": true
+      },
+      {
+        "question": "How many counselling sessions does the EAP offer?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Employee Assistance",
+        "hit": true
+      },
+      {
+        "question": "How often are laptops replaced?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Equipment",
+        "hit": true
+      },
+      {
+        "question": "What is the on-call allowance?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "On-Call",
+        "hit": true
+      },
+      {
+        "question": "What is the referral bonus?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Referral",
+        "hit": true
+      },
+      {
+        "question": "What relocation lump sum applies to an international move?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Relocation",
+        "hit": true
+      },
+      {
+        "question": "How many paid volunteering days are there?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Volunteering",
+        "hit": true
+      },
+      {
+        "question": "How soon must a new manager complete Manager Essentials training?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Manager Essentials",
+        "hit": true
+      },
+      {
+        "question": "What is the notice period for a confirmed people manager?",
+        "expected_document": "Employee Handbook",
+        "expected_section": "Notice",
+        "hit": true
+      }
+    ]
+  }
+}

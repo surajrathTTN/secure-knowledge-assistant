@@ -1,0 +1,1418 @@
+{
+  "experiment": "Employee Handbook Chapter vs Subsection Retrieval",
+  "questions": "Q15-Q35",
+  "metrics": [
+    "Hit@5",
+    "Correct expected subsection in Top 5"
+  ],
+  "results": [
+    {
+      "strategy": "Chapter-level (##)",
+      "total_chunks": 27,
+      "questions_evaluated": 21,
+      "hit_at_5": 17,
+      "hit_at_5_percentage": 80.95,
+      "correct_subsection_in_top_5": 0,
+      "correct_subsection_percentage": 0.0,
+      "question_results": [
+        {
+          "question_id": 15,
+          "expected_section": "5.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -0.0425553023815155
+            },
+            {
+              "heading": "5. Remote and Hybrid Working",
+              "section_number": "5",
+              "rerank_score": -2.929887294769287
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -4.360605239868164
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": -4.662930965423584
+            },
+            {
+              "heading": "21. Relocation and Business Travel",
+              "section_number": "21",
+              "rerank_score": -5.483135223388672
+            }
+          ]
+        },
+        {
+          "question_id": 16,
+          "expected_section": "5.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -2.130094528198242
+            },
+            {
+              "heading": "5. Remote and Hybrid Working",
+              "section_number": "5",
+              "rerank_score": -4.0054473876953125
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -7.476037979125977
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -7.850069046020508
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -8.962818145751953
+            }
+          ]
+        },
+        {
+          "question_id": 17,
+          "expected_section": "6.6",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "6. Performance Management",
+              "section_number": "6",
+              "rerank_score": 2.2450408935546875
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -2.3660731315612793
+            },
+            {
+              "heading": "24. A Guide for People Managers",
+              "section_number": "24",
+              "rerank_score": -5.177088737487793
+            },
+            {
+              "heading": "9. Equipment and Workspace",
+              "section_number": "9",
+              "rerank_score": -6.737103462219238
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": -6.8618316650390625
+            }
+          ]
+        },
+        {
+          "question_id": 18,
+          "expected_section": "7.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -2.007462978363037
+            },
+            {
+              "heading": "21. Relocation and Business Travel",
+              "section_number": "21",
+              "rerank_score": -7.606915473937988
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -7.912298202514648
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -8.262426376342773
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -8.413817405700684
+            }
+          ]
+        },
+        {
+          "question_id": 19,
+          "expected_section": "8.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -8.572874069213867
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -8.835124969482422
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -9.500545501708984
+            },
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -9.626965522766113
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -9.804932594299316
+            }
+          ]
+        },
+        {
+          "question_id": 20,
+          "expected_section": "8.5",
+          "hit_at_5": false,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "27. Appendices",
+              "section_number": "27",
+              "rerank_score": -4.232156753540039
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -5.509420871734619
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -7.798816204071045
+            },
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": -7.816316604614258
+            },
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -8.457517623901367
+            }
+          ]
+        },
+        {
+          "question_id": 21,
+          "expected_section": "9.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "9. Equipment and Workspace",
+              "section_number": "9",
+              "rerank_score": 5.100879669189453
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": -6.324383735656738
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -9.19608211517334
+            },
+            {
+              "heading": "13. Working with Customers",
+              "section_number": "13",
+              "rerank_score": -9.308586120605469
+            },
+            {
+              "heading": "11. Information Security and Data Privacy",
+              "section_number": "11",
+              "rerank_score": -9.546653747558594
+            }
+          ]
+        },
+        {
+          "question_id": 22,
+          "expected_section": "10.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "22. Office Guides",
+              "section_number": "22",
+              "rerank_score": 1.8303184509277344
+            },
+            {
+              "heading": "10. Health, Safety and Wellbeing at Work",
+              "section_number": "10",
+              "rerank_score": 0.04028892517089844
+            },
+            {
+              "heading": "1. Welcome and Company Overview",
+              "section_number": "1",
+              "rerank_score": -7.065677642822266
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -7.12390661239624
+            },
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -11.195932388305664
+            }
+          ]
+        },
+        {
+          "question_id": 23,
+          "expected_section": "11.5",
+          "hit_at_5": false,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "16. Diversity, Equity and Inclusion",
+              "section_number": "16",
+              "rerank_score": -6.508210182189941
+            },
+            {
+              "heading": "14. Intellectual Property and Confidentiality",
+              "section_number": "14",
+              "rerank_score": -9.277292251586914
+            },
+            {
+              "heading": "1. Welcome and Company Overview",
+              "section_number": "1",
+              "rerank_score": -10.649036407470703
+            },
+            {
+              "heading": "13. Working with Customers",
+              "section_number": "13",
+              "rerank_score": -10.756802558898926
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -10.761295318603516
+            }
+          ]
+        },
+        {
+          "question_id": 24,
+          "expected_section": "19.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "19. On-Call and Out-of-Hours Support",
+              "section_number": "19",
+              "rerank_score": -0.4630618989467621
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -7.0551347732543945
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -8.18728256225586
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -10.435186386108398
+            },
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -10.44182014465332
+            }
+          ]
+        },
+        {
+          "question_id": 25,
+          "expected_section": "20.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": -7.147995948791504
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -8.453258514404297
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -8.900640487670898
+            },
+            {
+              "heading": "21. Relocation and Business Travel",
+              "section_number": "21",
+              "rerank_score": -9.479636192321777
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -9.61874771118164
+            }
+          ]
+        },
+        {
+          "question_id": 26,
+          "expected_section": "21.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "21. Relocation and Business Travel",
+              "section_number": "21",
+              "rerank_score": 2.0842692852020264
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -9.249492645263672
+            },
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": -10.727840423583984
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -10.901866912841797
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -11.15372085571289
+            }
+          ]
+        },
+        {
+          "question_id": 27,
+          "expected_section": "22.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "22. Office Guides",
+              "section_number": "22",
+              "rerank_score": -1.524803638458252
+            },
+            {
+              "heading": "10. Health, Safety and Wellbeing at Work",
+              "section_number": "10",
+              "rerank_score": -8.397590637207031
+            },
+            {
+              "heading": "1. Welcome and Company Overview",
+              "section_number": "1",
+              "rerank_score": -8.404051780700684
+            },
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -10.801430702209473
+            },
+            {
+              "heading": "5. Remote and Hybrid Working",
+              "section_number": "5",
+              "rerank_score": -10.964056015014648
+            }
+          ]
+        },
+        {
+          "question_id": 28,
+          "expected_section": "23.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "23. Culture, Events and Community",
+              "section_number": "23",
+              "rerank_score": -0.8097972273826599
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -8.494382858276367
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -8.49752140045166
+            },
+            {
+              "heading": "26. Frequently Asked Questions",
+              "section_number": "26",
+              "rerank_score": -9.104602813720703
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -9.292211532592773
+            }
+          ]
+        },
+        {
+          "question_id": 29,
+          "expected_section": "24.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "24. A Guide for People Managers",
+              "section_number": "24",
+              "rerank_score": 6.153286933898926
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": 1.5916686058044434
+            },
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": -2.8156545162200928
+            },
+            {
+              "heading": "7. Learning and Development",
+              "section_number": "7",
+              "rerank_score": -3.7391443252563477
+            },
+            {
+              "heading": "3. Employment Basics",
+              "section_number": "3",
+              "rerank_score": -4.880720615386963
+            }
+          ]
+        },
+        {
+          "question_id": 30,
+          "expected_section": "18.8",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -5.419046878814697
+            },
+            {
+              "heading": "1. Welcome and Company Overview",
+              "section_number": "1",
+              "rerank_score": -10.190874099731445
+            },
+            {
+              "heading": "16. Diversity, Equity and Inclusion",
+              "section_number": "16",
+              "rerank_score": -10.2628173828125
+            },
+            {
+              "heading": "3. Employment Basics",
+              "section_number": "3",
+              "rerank_score": -10.473966598510742
+            },
+            {
+              "heading": "8. Benefits and Wellbeing",
+              "section_number": "8",
+              "rerank_score": -10.494819641113281
+            }
+          ]
+        },
+        {
+          "question_id": 31,
+          "expected_section": "19.8",
+          "hit_at_5": false,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -2.901089668273926
+            },
+            {
+              "heading": "12. Communication and Collaboration",
+              "section_number": "12",
+              "rerank_score": -2.985846519470215
+            },
+            {
+              "heading": "17. Raising Concerns and Resolving Disagreements",
+              "section_number": "17",
+              "rerank_score": -2.989043951034546
+            },
+            {
+              "heading": "13. Working with Customers",
+              "section_number": "13",
+              "rerank_score": -3.9326095581054688
+            },
+            {
+              "heading": "9. Equipment and Workspace",
+              "section_number": "9",
+              "rerank_score": -5.506160259246826
+            }
+          ]
+        },
+        {
+          "question_id": 32,
+          "expected_section": "3.6",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": 0.8151981234550476
+            },
+            {
+              "heading": "24. A Guide for People Managers",
+              "section_number": "24",
+              "rerank_score": -0.41755038499832153
+            },
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": -4.416064262390137
+            },
+            {
+              "heading": "3. Employment Basics",
+              "section_number": "3",
+              "rerank_score": -4.693876266479492
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": -6.387510776519775
+            }
+          ]
+        },
+        {
+          "question_id": 33,
+          "expected_section": "11.3",
+          "hit_at_5": false,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "9. Equipment and Workspace",
+              "section_number": "9",
+              "rerank_score": -1.0042952299118042
+            },
+            {
+              "heading": "10. Health, Safety and Wellbeing at Work",
+              "section_number": "10",
+              "rerank_score": -4.890973091125488
+            },
+            {
+              "heading": "4. Onboarding Your First 90 Days",
+              "section_number": "4",
+              "rerank_score": -5.14247989654541
+            },
+            {
+              "heading": "27. Appendices",
+              "section_number": "27",
+              "rerank_score": -5.547263145446777
+            },
+            {
+              "heading": "13. Working with Customers",
+              "section_number": "13",
+              "rerank_score": -6.612646579742432
+            }
+          ]
+        },
+        {
+          "question_id": 34,
+          "expected_section": "3.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "3. Employment Basics",
+              "section_number": "3",
+              "rerank_score": 3.212966203689575
+            },
+            {
+              "heading": "20. Recruitment, Referrals and Internal Mobility",
+              "section_number": "20",
+              "rerank_score": 0.26791059970855713
+            },
+            {
+              "heading": "24. A Guide for People Managers",
+              "section_number": "24",
+              "rerank_score": -1.0413897037506104
+            },
+            {
+              "heading": "18. Leaving the Company",
+              "section_number": "18",
+              "rerank_score": -2.3222570419311523
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -3.4987192153930664
+            }
+          ]
+        },
+        {
+          "question_id": 35,
+          "expected_section": "19.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": false,
+          "top_5": [
+            {
+              "heading": "13. Working with Customers",
+              "section_number": "13",
+              "rerank_score": -0.05181507021188736
+            },
+            {
+              "heading": "19. On-Call and Out-of-Hours Support",
+              "section_number": "19",
+              "rerank_score": -3.7597594261169434
+            },
+            {
+              "heading": "17. Raising Concerns and Resolving Disagreements",
+              "section_number": "17",
+              "rerank_score": -8.714349746704102
+            },
+            {
+              "heading": "25. Glossary",
+              "section_number": "25",
+              "rerank_score": -9.658802032470703
+            },
+            {
+              "heading": "10. Health, Safety and Wellbeing at Work",
+              "section_number": "10",
+              "rerank_score": -10.679279327392578
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "strategy": "Subsection-level (###)",
+      "total_chunks": 196,
+      "questions_evaluated": 21,
+      "hit_at_5": 21,
+      "hit_at_5_percentage": 100.0,
+      "correct_subsection_in_top_5": 21,
+      "correct_subsection_percentage": 100.0,
+      "question_results": [
+        {
+          "question_id": 15,
+          "expected_section": "5.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "5.3 Working from Another Location",
+              "section_number": "5.3",
+              "rerank_score": 7.6640825271606445
+            },
+            {
+              "heading": "26.1 Working Arrangements",
+              "section_number": "26.1",
+              "rerank_score": 2.1334612369537354
+            },
+            {
+              "heading": "21.4 Visas and Immigration",
+              "section_number": "21.4",
+              "rerank_score": -2.084746837615967
+            },
+            {
+              "heading": "27.4 Appendix D: Quick Reference of Key Numbers",
+              "section_number": "27.4",
+              "rerank_score": -3.6717934608459473
+            },
+            {
+              "heading": "4.1 Before Day One",
+              "section_number": "4.1",
+              "rerank_score": -4.779445171356201
+            }
+          ]
+        },
+        {
+          "question_id": 16,
+          "expected_section": "5.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "5.4 Home Office Support",
+              "section_number": "5.4",
+              "rerank_score": 7.350610256195068
+            },
+            {
+              "heading": "26.1 Working Arrangements",
+              "section_number": "26.1",
+              "rerank_score": 1.602064847946167
+            },
+            {
+              "heading": "22.3 Singapore Office",
+              "section_number": "22.3",
+              "rerank_score": -5.965604782104492
+            },
+            {
+              "heading": "19.4 On-Call Allowance",
+              "section_number": "19.4",
+              "rerank_score": -7.124428749084473
+            },
+            {
+              "heading": "20.3 The Referral Programme",
+              "section_number": "20.3",
+              "rerank_score": -7.221768379211426
+            }
+          ]
+        },
+        {
+          "question_id": 17,
+          "expected_section": "6.6",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "6.6 Performance Improvement Plans",
+              "section_number": "6.6",
+              "rerank_score": 8.192663192749023
+            },
+            {
+              "heading": "24.8 Handling Underperformance",
+              "section_number": "24.8",
+              "rerank_score": 6.845739841461182
+            },
+            {
+              "heading": "26.4 People Processes",
+              "section_number": "26.4",
+              "rerank_score": 3.3574390411376953
+            },
+            {
+              "heading": "25.1 Common Terms",
+              "section_number": "25.1",
+              "rerank_score": 0.016633518040180206
+            },
+            {
+              "heading": "4.4 The 30-60-90 Plan",
+              "section_number": "4.4",
+              "rerank_score": -3.310619831085205
+            }
+          ]
+        },
+        {
+          "question_id": 18,
+          "expected_section": "7.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "7.4 Tuition Support for Degrees",
+              "section_number": "7.4",
+              "rerank_score": 5.599526405334473
+            },
+            {
+              "heading": "18.4 Final Pay and Settlement",
+              "section_number": "18.4",
+              "rerank_score": -2.9912140369415283
+            },
+            {
+              "heading": "21.3 Repayment",
+              "section_number": "21.3",
+              "rerank_score": -3.0044054985046387
+            },
+            {
+              "heading": "26.2 Pay, Benefits and Learning",
+              "section_number": "26.2",
+              "rerank_score": -7.134464263916016
+            },
+            {
+              "heading": "7.2 Learning Days",
+              "section_number": "7.2",
+              "rerank_score": -9.296939849853516
+            }
+          ]
+        },
+        {
+          "question_id": 19,
+          "expected_section": "8.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "8.3 Retirement Savings",
+              "section_number": "8.3",
+              "rerank_score": 3.178539514541626
+            },
+            {
+              "heading": "18.7 References and Alumni",
+              "section_number": "18.7",
+              "rerank_score": -10.747913360595703
+            },
+            {
+              "heading": "23.3 Annual Offsite",
+              "section_number": "23.3",
+              "rerank_score": -11.033567428588867
+            },
+            {
+              "heading": "20.6 Internal Transfers",
+              "section_number": "20.6",
+              "rerank_score": -11.142404556274414
+            },
+            {
+              "heading": "6.2 Goal Setting",
+              "section_number": "6.2",
+              "rerank_score": -11.177129745483398
+            }
+          ]
+        },
+        {
+          "question_id": 20,
+          "expected_section": "8.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "8.5 Employee Assistance Programme",
+              "section_number": "8.5",
+              "rerank_score": 8.212396621704102
+            },
+            {
+              "heading": "26.2 Pay, Benefits and Learning",
+              "section_number": "26.2",
+              "rerank_score": 0.418316125869751
+            },
+            {
+              "heading": "27.3 Appendix C: Revision History",
+              "section_number": "27.3",
+              "rerank_score": -3.0248398780822754
+            },
+            {
+              "heading": "7.5 Mentoring Programme",
+              "section_number": "7.5",
+              "rerank_score": -6.377371788024902
+            },
+            {
+              "heading": "7.3 Internal Training",
+              "section_number": "7.3",
+              "rerank_score": -6.651610851287842
+            }
+          ]
+        },
+        {
+          "question_id": 21,
+          "expected_section": "9.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "9.2 Laptop Refresh",
+              "section_number": "9.2",
+              "rerank_score": 9.290858268737793
+            },
+            {
+              "heading": "9.3 Looking After Equipment",
+              "section_number": "9.3",
+              "rerank_score": -1.2400431632995605
+            },
+            {
+              "heading": "9.1 What You Receive",
+              "section_number": "9.1",
+              "rerank_score": -3.522603988647461
+            },
+            {
+              "heading": "11.3 Lost or Stolen Devices",
+              "section_number": "11.3",
+              "rerank_score": -6.667840480804443
+            },
+            {
+              "heading": "4.1 Before Day One",
+              "section_number": "4.1",
+              "rerank_score": -7.658522605895996
+            }
+          ]
+        },
+        {
+          "question_id": 22,
+          "expected_section": "10.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "22.2 Pune Office",
+              "section_number": "22.2",
+              "rerank_score": 8.48377799987793
+            },
+            {
+              "heading": "10.3 Assembly Points",
+              "section_number": "10.3",
+              "rerank_score": 6.7193779945373535
+            },
+            {
+              "heading": "8.6 Cafeteria and Refreshments",
+              "section_number": "8.6",
+              "rerank_score": -2.7140650749206543
+            },
+            {
+              "heading": "1.2 Who We Are",
+              "section_number": "1.2",
+              "rerank_score": -3.003650426864624
+            },
+            {
+              "heading": "22.6 Parking and Commuting",
+              "section_number": "22.6",
+              "rerank_score": -4.5811872482299805
+            }
+          ]
+        },
+        {
+          "question_id": 23,
+          "expected_section": "11.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "11.5 Data Classification",
+              "section_number": "11.5",
+              "rerank_score": 2.2673187255859375
+            },
+            {
+              "heading": "16.3 Pay Equity",
+              "section_number": "16.3",
+              "rerank_score": -6.251514434814453
+            },
+            {
+              "heading": "24.10 Managing Pay and Promotion Conversations",
+              "section_number": "24.10",
+              "rerank_score": -8.176055908203125
+            },
+            {
+              "heading": "16.1 Our Commitment",
+              "section_number": "16.1",
+              "rerank_score": -10.066629409790039
+            },
+            {
+              "heading": "13.3 Customer Data",
+              "section_number": "13.3",
+              "rerank_score": -10.281039237976074
+            }
+          ]
+        },
+        {
+          "question_id": 24,
+          "expected_section": "19.4",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "19.4 On-Call Allowance",
+              "section_number": "19.4",
+              "rerank_score": 7.561175346374512
+            },
+            {
+              "heading": "19.1 Why We Have On-Call",
+              "section_number": "19.1",
+              "rerank_score": -3.518183708190918
+            },
+            {
+              "heading": "19.6 Being Ready for a Shift",
+              "section_number": "19.6",
+              "rerank_score": -3.570636510848999
+            },
+            {
+              "heading": "8.4 Wellness Allowance",
+              "section_number": "8.4",
+              "rerank_score": -5.211503505706787
+            },
+            {
+              "heading": "19.3 Response Commitments",
+              "section_number": "19.3",
+              "rerank_score": -6.139100074768066
+            }
+          ]
+        },
+        {
+          "question_id": 25,
+          "expected_section": "20.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "20.3 The Referral Programme",
+              "section_number": "20.3",
+              "rerank_score": 7.061802387237549
+            },
+            {
+              "heading": "7.4 Tuition Support for Degrees",
+              "section_number": "7.4",
+              "rerank_score": -7.8894243240356445
+            },
+            {
+              "heading": "21.2 Relocation Package",
+              "section_number": "21.2",
+              "rerank_score": -7.929314136505127
+            },
+            {
+              "heading": "7.1 Annual Learning Budget",
+              "section_number": "7.1",
+              "rerank_score": -9.884027481079102
+            },
+            {
+              "heading": "8.2 Life and Accident Insurance",
+              "section_number": "8.2",
+              "rerank_score": -10.208220481872559
+            }
+          ]
+        },
+        {
+          "question_id": 26,
+          "expected_section": "21.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "21.2 Relocation Package",
+              "section_number": "21.2",
+              "rerank_score": 4.967662811279297
+            },
+            {
+              "heading": "21.3 Repayment",
+              "section_number": "21.3",
+              "rerank_score": 2.757589817047119
+            },
+            {
+              "heading": "21.4 Visas and Immigration",
+              "section_number": "21.4",
+              "rerank_score": -6.134374618530273
+            },
+            {
+              "heading": "21.1 Relocation Overview",
+              "section_number": "21.1",
+              "rerank_score": -9.31552505493164
+            },
+            {
+              "heading": "20.8 Contingent Workers",
+              "section_number": "20.8",
+              "rerank_score": -10.266214370727539
+            }
+          ]
+        },
+        {
+          "question_id": 27,
+          "expected_section": "22.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "8.6 Cafeteria and Refreshments",
+              "section_number": "8.6",
+              "rerank_score": 8.184724807739258
+            },
+            {
+              "heading": "22.3 Singapore Office",
+              "section_number": "22.3",
+              "rerank_score": 4.841208457946777
+            },
+            {
+              "heading": "22.2 Pune Office",
+              "section_number": "22.2",
+              "rerank_score": -6.766027450561523
+            },
+            {
+              "heading": "10.3 Assembly Points",
+              "section_number": "10.3",
+              "rerank_score": -9.720714569091797
+            },
+            {
+              "heading": "9.1 What You Receive",
+              "section_number": "9.1",
+              "rerank_score": -10.388405799865723
+            }
+          ]
+        },
+        {
+          "question_id": 28,
+          "expected_section": "23.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "23.5 Volunteering",
+              "section_number": "23.5",
+              "rerank_score": 7.067293167114258
+            },
+            {
+              "heading": "7.2 Learning Days",
+              "section_number": "7.2",
+              "rerank_score": -5.995603561401367
+            },
+            {
+              "heading": "4.3 The Onboarding Buddy",
+              "section_number": "4.3",
+              "rerank_score": -7.9235005378723145
+            },
+            {
+              "heading": "18.4 Final Pay and Settlement",
+              "section_number": "18.4",
+              "rerank_score": -8.571671485900879
+            },
+            {
+              "heading": "23.7 Community Groups",
+              "section_number": "23.7",
+              "rerank_score": -9.514070510864258
+            }
+          ]
+        },
+        {
+          "question_id": 29,
+          "expected_section": "24.2",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "24.2 Manager Essentials Training",
+              "section_number": "24.2",
+              "rerank_score": 9.664276123046875
+            },
+            {
+              "heading": "4.5 Mandatory Training Schedule",
+              "section_number": "4.5",
+              "rerank_score": 1.3652737140655518
+            },
+            {
+              "heading": "4.2 Your First Week",
+              "section_number": "4.2",
+              "rerank_score": 0.05326744168996811
+            },
+            {
+              "heading": "3.5 Probation",
+              "section_number": "3.5",
+              "rerank_score": -2.3556301593780518
+            },
+            {
+              "heading": "4.4 The 30-60-90 Plan",
+              "section_number": "4.4",
+              "rerank_score": -2.403031349182129
+            }
+          ]
+        },
+        {
+          "question_id": 30,
+          "expected_section": "18.8",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "18.8 Redundancy and Restructuring",
+              "section_number": "18.8",
+              "rerank_score": 2.957885265350342
+            },
+            {
+              "heading": "21.3 Repayment",
+              "section_number": "21.3",
+              "rerank_score": -10.122459411621094
+            },
+            {
+              "heading": "18.4 Final Pay and Settlement",
+              "section_number": "18.4",
+              "rerank_score": -10.484704971313477
+            },
+            {
+              "heading": "18.7 References and Alumni",
+              "section_number": "18.7",
+              "rerank_score": -10.950570106506348
+            },
+            {
+              "heading": "1.1 A Message to New Colleagues",
+              "section_number": "1.1",
+              "rerank_score": -11.14942741394043
+            }
+          ]
+        },
+        {
+          "question_id": 31,
+          "expected_section": "19.8",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "19.8 After the Incident",
+              "section_number": "19.8",
+              "rerank_score": 10.139606475830078
+            },
+            {
+              "heading": "17.4 Formal Grievances",
+              "section_number": "17.4",
+              "rerank_score": 2.7820980548858643
+            },
+            {
+              "heading": "10.6 Reporting Accidents and Near Misses",
+              "section_number": "10.6",
+              "rerank_score": -0.7315777540206909
+            },
+            {
+              "heading": "26.4 People Processes",
+              "section_number": "26.4",
+              "rerank_score": -1.6045048236846924
+            },
+            {
+              "heading": "24.5 Approvals and Response Times",
+              "section_number": "24.5",
+              "rerank_score": -1.8113932609558105
+            }
+          ]
+        },
+        {
+          "question_id": 32,
+          "expected_section": "3.6",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "3.6 Notice Periods",
+              "section_number": "3.6",
+              "rerank_score": 7.22773551940918
+            },
+            {
+              "heading": "27.4 Appendix D: Quick Reference of Key Numbers",
+              "section_number": "27.4",
+              "rerank_score": 4.7591753005981445
+            },
+            {
+              "heading": "26.4 People Processes",
+              "section_number": "26.4",
+              "rerank_score": 3.3627097606658936
+            },
+            {
+              "heading": "3.5 Probation",
+              "section_number": "3.5",
+              "rerank_score": 3.0135011672973633
+            },
+            {
+              "heading": "3.7 Changes to Your Role",
+              "section_number": "3.7",
+              "rerank_score": 1.6848070621490479
+            }
+          ]
+        },
+        {
+          "question_id": 33,
+          "expected_section": "11.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "26.3 Security and Safety",
+              "section_number": "26.3",
+              "rerank_score": 7.4475202560424805
+            },
+            {
+              "heading": "9.3 Looking After Equipment",
+              "section_number": "9.3",
+              "rerank_score": 6.565892219543457
+            },
+            {
+              "heading": "11.3 Lost or Stolen Devices",
+              "section_number": "11.3",
+              "rerank_score": 5.551034927368164
+            },
+            {
+              "heading": "10.6 Reporting Accidents and Near Misses",
+              "section_number": "10.6",
+              "rerank_score": 2.528061866760254
+            },
+            {
+              "heading": "9.2 Laptop Refresh",
+              "section_number": "9.2",
+              "rerank_score": -2.564695358276367
+            }
+          ]
+        },
+        {
+          "question_id": 34,
+          "expected_section": "3.5",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "3.5 Probation",
+              "section_number": "3.5",
+              "rerank_score": 9.08544635772705
+            },
+            {
+              "heading": "26.4 People Processes",
+              "section_number": "26.4",
+              "rerank_score": 5.769662857055664
+            },
+            {
+              "heading": "3.6 Notice Periods",
+              "section_number": "3.6",
+              "rerank_score": 3.6620144844055176
+            },
+            {
+              "heading": "27.4 Appendix D: Quick Reference of Key Numbers",
+              "section_number": "27.4",
+              "rerank_score": 3.4395642280578613
+            },
+            {
+              "heading": "20.6 Internal Transfers",
+              "section_number": "20.6",
+              "rerank_score": 2.859935760498047
+            }
+          ]
+        },
+        {
+          "question_id": 35,
+          "expected_section": "19.3",
+          "hit_at_5": true,
+          "correct_subsection_retrieved": true,
+          "top_5": [
+            {
+              "heading": "13.6 Escalating Service Incidents",
+              "section_number": "13.6",
+              "rerank_score": 5.216489791870117
+            },
+            {
+              "heading": "19.3 Response Commitments",
+              "section_number": "19.3",
+              "rerank_score": 2.9940199851989746
+            },
+            {
+              "heading": "19.8 After the Incident",
+              "section_number": "19.8",
+              "rerank_score": -2.262681007385254
+            },
+            {
+              "heading": "19.7 Incident Commander Duties",
+              "section_number": "19.7",
+              "rerank_score": -2.789531707763672
+            },
+            {
+              "heading": "11.10 Reporting a Security Incident",
+              "section_number": "11.10",
+              "rerank_score": -4.593355655670166
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
